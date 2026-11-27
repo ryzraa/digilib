@@ -1,0 +1,1 @@
+PDF.js viewer placeholder. For a complete reader UI, download the official PDF.js generic build and place viewer.html and its assets here. The backend-protected stream endpoint is pdf-stream.php. Do not place original PDFs in public folders.

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DIGILIB Reader</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8edf3;font:14px Arial,sans-serif;color:#193b65}
+.toolbar{height:54px;background:#193b65;color:white;display:flex;align-items:center;justify-content:center;gap:12px;position:sticky;top:0}
+button{border:0;border-radius:6px;padding:7px 11px;background:#fff;color:#193b65;cursor:pointer;font-weight:600}
+#pageInfo{min-width:90px;text-align:center}#zoom{min-width:55px;text-align:center}
+main{padding:22px;display:flex;justify-content:center}
+canvas{max-width:100%;height:auto!important;background:white;box-shadow:0 4px 20px #9aa8b8}
+#message{padding:30px;text-align:center;color:#53677e}
+</style>
+</head>
+<body>
+<div class="toolbar">
+<button id="prev">‹ Sebelumnya</button><span id="pageInfo">Halaman 1</span>
+<button id="next">Berikutnya ›</button><button id="minus">−</button><span id="zoom">100%</span><button id="plus">+</button>
+</div>
+<main><div><div id="message">Memuat buku…</div><canvas id="pdf"></canvas></div></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+(async()=>{
+ const params=new URLSearchParams(location.search), file=params.get('file');
+ const canvas=document.getElementById('pdf'),ctx=canvas.getContext('2d');
+ const msg=document.getElementById('message'),info=document.getElementById('pageInfo'),zoomLabel=document.getElementById('zoom');
+ if(!file){msg.textContent='Alamat dokumen tidak tersedia.';return}
+ if(!window.pdfjsLib){msg.textContent='PDF.js gagal dimuat. Periksa koneksi internet.';return}
+ pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+ let pdf,page=1,scale=1;
+ async function render(){
+   const p=await pdf.getPage(page),vp=p.getViewport({scale});
+   canvas.width=vp.width;canvas.height=vp.height;
+   await p.render({canvasContext:ctx,viewport:vp}).promise;
+   info.textContent=`Halaman ${page} / ${pdf.numPages}`;zoomLabel.textContent=Math.round(scale*100)+'%';msg.style.display='none';
+ }
+ try{pdf=await pdfjsLib.getDocument({url:file,withCredentials:true}).promise;await render()}
+ catch(e){msg.textContent='Buku tidak dapat dibuka. Pastikan masa pinjam masih aktif dan file tersedia.';console.error(e)}
+ document.getElementById('prev').onclick=()=>{if(pdf&&page>1){page--;render()}};
+ document.getElementById('next').onclick=()=>{if(pdf&&page<pdf.numPages){page++;render()}};
+ document.getElementById('plus').onclick=()=>{if(pdf&&scale<2.2){scale+=.15;render()}};
+ document.getElementById('minus').onclick=()=>{if(pdf&&scale>.55){scale-=.15;render()}};
+})();
+</script>
+</body></html>

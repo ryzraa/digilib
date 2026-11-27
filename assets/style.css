@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--navy:#193b65;--blue:#3977b8;--pale:#eaf3fc;--bg:#f7f9fc;--ink:#1f2937;--muted:#718096;--line:#e5eaf1;--green:#16834a;--red:#c43b43;--shadow:0 12px 34px rgba(24,53,88,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.6}a{color:inherit;text-decoration:none}.container{max-width:1180px;margin:0 auto;padding:34px 26px 70px}.topbar{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(calc((100vw - 1180px)/2),26px);position:sticky;top:0;z-index:10}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.7px;color:var(--navy)}.brand-mark{background:var(--navy);color:#fff;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:20px}.brand-light{color:var(--blue)}.brand small{display:block;font-size:9px;letter-spacing:1.6px;color:#8794a5;font-weight:600;margin-top:-5px}.topbar nav{display:flex;align-items:center;gap:25px;color:#566477;font-size:13px}.topbar nav a:hover,.text-link{color:var(--blue)}.nav-user{color:var(--navy);font-weight:600}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:11px 18px;border-radius:9px;border:1px solid transparent;font-weight:650;font-size:13px;cursor:pointer;transition:.2s}.btn-primary{background:var(--navy);color:#fff}.btn-primary:hover{background:#24517f;transform:translateY(-1px)}.btn-outline{border-color:#d6e0eb;color:var(--navy);background:#fff}.btn-sm{padding:8px 13px}.full{width:100%;margin-top:16px}.hero{background:#edf4fb;border-radius:22px;min-height:370px;padding:54px 62px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;overflow:hidden}.eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;color:var(--blue)}h1,h2,h3,p{margin-top:0}h1{font-size:36px;line-height:1.18;letter-spacing:-1.5px;color:var(--navy);margin:12px 0}h1 em{font-style:normal;color:var(--blue)}h2{font-size:24px;color:var(--navy);letter-spacing:-.7px;margin:6px 0}h3{font-size:15px;color:var(--navy);margin:7px 0}.hero p{max-width:470px;color:#68788b;margin:16px 0 24px}.hero-art{height:250px;position:relative;display:grid;place-items:center}.book-stack{display:flex;align-items:end;transform:rotate(-5deg)}.book{width:112px;height:170px;border-radius:5px 12px 12px 5px;box-shadow:12px 14px 20px #9eb3ca;display:flex;align-items:center;justify-content:center;text-align:center;color:white;font-weight:800;font-size:15px;line-height:1.5;border-left:7px solid rgba(0,0,0,.12)}.book-one{background:#244a72;transform:rotate(-13deg) translateY(12px)}.book-two{background:#c28d5c;transform:rotate(5deg);height:190px}.book-three{background:#6d8293;transform:rotate(15deg) translateY(8px)}.hero-note{position:absolute;bottom:0;right:0;background:white;padding:10px 17px;border-radius:30px;color:var(--navy);font-weight:700;font-size:11px;box-shadow:var(--shadow)}.section-head{display:flex;justify-content:space-between;align-items:end;margin:42px 0 20px}.section-head h2{margin:5px 0}.book-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.book-card{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}.book-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.cover-placeholder{height:190px;margin:13px 13px 0;border-radius:9px;background:linear-gradient(145deg,#dceaf7,#a9c3dc);display:flex;align-items:center;justify-content:center;flex-direction:column;color:var(--navy);font-size:48px;font-weight:800;position:relative;overflow:hidden}.cover-placeholder:after{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(255,255,255,.5);border-radius:50%;right:-80px;bottom:-90px}.cover-placeholder small{font-size:8px;letter-spacing:2px}.book-info{padding:13px 15px 16px}.book-category{font-size:10px;color:var(--blue);font-weight:700;text-transform:uppercase;letter-spacing:.8px}.book-info h3{min-height:40px}.book-info p{color:var(--muted);font-size:12px;margin:0 0 12px}.book-bottom{display:flex;justify-content:space-between;font-size:11px;font-weight:650}.green{color:var(--green)!important}.danger{color:var(--red)!important}.muted{color:var(--muted)}.page-heading{margin:10px 0 28px}.page-heading p{margin-bottom:0}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:25px 0 36px}.stat-card,.panel{background:#fff;border:1px solid var(--line);border-radius:13px;padding:21px;box-shadow:0 5px 18px rgba(24,53,88,.025)}.stat-card span{display:block;color:var(--muted);font-size:12px}.stat-card strong{display:block;color:var(--navy);font-size:29px;margin-top:7px}.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.quick-card{background:#fff;border:1px solid var(--line);padding:22px;border-radius:13px;display:flex;flex-direction:column;gap:5px;color:var(--blue);font-size:23px}.quick-card strong{font-size:14px;color:var(--navy)}.quick-card small{font-size:11px;color:var(--muted)}.auth-wrap{display:flex;justify-content:center;padding:12px 0}.auth-card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:34px;width:100%;max-width:470px;box-shadow:var(--shadow)}.auth-card.wide{max-width:650px}.auth-card h1{font-size:27px}.auth-card form{margin-top:22px}label{display:block;font-size:12px;font-weight:650;color:#44546a;margin:13px 0 6px}input,select,textarea{width:100%;border:1px solid #dce3ec;border-radius:8px;padding:11px 12px;font:inherit;font-size:13px;color:var(--ink);background:#fff;outline:none}input:focus,select:focus,textarea:focus{border-color:#6e9bc7;box-shadow:0 0 0 3px #eaf3fc}textarea{resize:vertical}.auth-bottom{text-align:center;color:var(--muted);font-size:12px;margin:20px 0 0}.auth-bottom a{color:var(--blue);font-weight:700}.alert{padding:12px 16px;border-radius:9px;margin-bottom:20px;font-size:13px}.alert-success{background:#e8f7ef;color:#176b40}.alert-error{background:#fff0f0;color:#a52e35}.alert-warning{background:#fff7e7;color:#91610d}.dev-otp{background:#fff8e8;border:1px dashed #e4bd65;padding:12px;border-radius:8px;margin-top:16px;color:#805b13}.filter-bar{display:flex;gap:10px;margin-bottom:24px}.filter-bar input{flex:1}.filter-bar select{max-width:220px}.detail-layout{display:grid;grid-template-columns:280px 1fr;gap:42px;padding:25px 0}.detail-cover .cover-placeholder{height:350px;margin:0}.detail-meta{display:grid;gap:8px;color:var(--muted);font-size:12px;margin:20px 0}.badge{display:inline-block;padding:5px 9px;border-radius:20px;background:#edf3fa;color:var(--navy);font-size:10px;font-weight:700}.badge-warn{background:#fff3dc;color:#9a6813}.table-wrap{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:auto}table{width:100%;border-collapse:collapse;min-width:700px}th,td{text-align:left;padding:15px 17px;border-bottom:1px solid var(--line);font-size:12px}th{background:#f7f9fc;color:#718096;font-size:10px;text-transform:uppercase;letter-spacing:.7px}td small{display:block;color:var(--muted);margin-top:3px}.inline{display:inline}.link-button{border:0;background:none;color:var(--blue);cursor:pointer;font:inherit;font-size:12px}.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}.list-row{padding:13px 0;border-bottom:1px solid var(--line)}.list-row small{display:block;color:var(--muted)}.reader-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.reader-head h2{margin:4px 0}.reader-frame{height:78vh;background:#dce2e9;border-radius:12px;overflow:hidden}.reader-frame iframe{width:100%;height:100%;border:0}.empty-state{padding:40px;text-align:center;color:var(--muted);background:#fff;border:1px dashed #d4deea;border-radius:12px}.footer{text-align:center;color:#9aa6b5;font-size:11px;padding:25px;border-top:1px solid var(--line);background:white}@media(max-width:900px){.book-grid{grid-template-columns:repeat(3,1fr)}.stats-grid,.quick-grid{grid-template-columns:repeat(2,1fr)}.hero{padding:38px;grid-template-columns:1fr}.hero-art{display:none}}@media(max-width:600px){.topbar{padding:0 15px;height:auto;min-height:68px;flex-wrap:wrap}.topbar nav{gap:12px;flex-wrap:wrap;padding:10px 0;font-size:11px}.container{padding:24px 15px 50px}.hero{padding:28px 22px}.hero h1{font-size:30px}.book-grid{grid-template-columns:repeat(2,1fr);gap:11px}.cover-placeholder{height:145px}.book-info{padding:10px}.stats-grid,.quick-grid,.split{grid-template-columns:1fr 1fr}.filter-bar{flex-wrap:wrap}.filter-bar select{max-width:none}.detail-layout{grid-template-columns:1fr}.detail-cover .cover-placeholder{height:230px;max-width:220px}.auth-card{padding:24px}.reader-head{align-items:flex-start;gap:12px;flex-direction:column}}
+
+/* ==================================
+   DIGILIB REVISION - BOOK COVER
+================================== */
+
+.book-cover-wrap {
+    height: 190px;
+    margin: 13px 13px 0;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #eaf3fc;
+}
+
+.book-cover-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.detail-cover-img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    background: #edf4fb;
+    border-radius: 12px;
+    padding: 8px;
+}
+
+
+/* ==================================
+   BUTTON BACA BUKU
+================================== */
+
+.btn-read {
+    background: #193b65;
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 8px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: .2s;
+}
+
+.btn-read:hover {
+    background: #3977b8;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+
+/* ==================================
+   BUTTON KEMBALIKAN
+================================== */
+
+.btn-return {
+    background: #fff0f0;
+    color: #b42332;
+
+    border: 1px solid #f0b8b8;
+
+    padding: 10px 16px;
+    border-radius: 8px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn-return:hover {
+    background: #b42332;
+    color: white;
+}
+
+.loan-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.loan-actions form {
+    margin: 0;
+}
+
+
+/* ==================================
+   CATEGORY MANAGEMENT
+================================== */
+
+.category-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.category-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+}
+
+.link-button:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
+
+
+/* ==================================
+   RESPONSIVE
+================================== */
+
+@media(max-width:600px) {
+
+    .book-cover-wrap {
+        height: 145px;
+    }
+
+    .detail-cover-img {
+        height: 230px;
+        max-width: 220px;
+    }
+
+    .loan-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .loan-actions .btn {
+        width: 100%;
+    }
+
+}
+
+/* ==================================
+   ADMIN: COVER, STATUS FILE, KELOLA BUKU
+================================== */
+.admin-cover-preview {
+    display: block;
+    width: 120px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    flex-shrink: 0;
+}
+
+.file-status {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 14px;
+    margin: 6px 0 10px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+.file-status small {
+    display: block;
+    margin-top: 3px;
+    color: var(--muted);
+}
+
+.badge-ok { background: #e3f5ea; color: var(--green); }
+.badge-no { background: #fbe9ea; color: var(--red); }
+
+.book-cell {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.table-cover {
+    width: 46px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--line);
+    flex-shrink: 0;
+}
+
+.table-cover.placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--pale);
+    color: var(--navy);
+    font-weight: 800;
+    font-size: 18px;
+}
